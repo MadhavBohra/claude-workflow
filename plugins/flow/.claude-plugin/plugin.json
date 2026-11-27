@@ -1,0 +1,13 @@
+{
+  "name": "flow",
+  "version": "0.1.0",
+  "description": "Parallel worktree development, PR shipping, testing, docs, clean-code review, security audits (general + Cloudflare), token discipline, and safety hooks.",
+  "author": {
+    "name": "MadhavBohra",
+    "url": "https://github.com/MadhavBohra"
+  },
+  "homepage": "https://github.com/MadhavBohra/claude-workflow",
+  "repository": "https://github.com/MadhavBohra/claude-workflow",
+  "license": "MIT",
+  "keywords": ["worktrees", "pull-requests", "testing", "security", "cloudflare", "tokens"]
+}

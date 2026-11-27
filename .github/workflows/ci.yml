@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Manifests are valid JSON
+        run: |
+          python3 -m json.tool .claude-plugin/marketplace.json > /dev/null
+          python3 -m json.tool plugins/flow/.claude-plugin/plugin.json > /dev/null
+          python3 -m json.tool plugins/flow/hooks/hooks.json > /dev/null
+      - name: Every skill has name and description
+        run: |
+          for f in plugins/flow/skills/*/SKILL.md; do
+            head -n 5 "$f" | grep -q '^name: ' || { echo "missing name: $f"; exit 1; }
+            head -n 5 "$f" | grep -q '^description: ' || { echo "missing description: $f"; exit 1; }
+          done
+      - name: Guard hook tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Worktree script tests
+        run: bash tests/test_wt.sh

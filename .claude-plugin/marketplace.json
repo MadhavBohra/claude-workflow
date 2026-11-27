@@ -1,0 +1,16 @@
+{
+  "name": "claude-workflow",
+  "description": "Personal Claude Code toolkit: parallel worktrees, tested and documented PRs, clean code, security audits, and lean token usage.",
+  "owner": {
+    "name": "MadhavBohra",
+    "url": "https://github.com/MadhavBohra"
+  },
+  "plugins": [
+    {
+      "name": "flow",
+      "description": "Parallel worktree development, PR shipping, testing, docs, clean-code review, security audits (general + Cloudflare), token discipline, and safety hooks.",
+      "category": "development",
+      "source": "./plugins/flow"
+    }
+  ]
+}
