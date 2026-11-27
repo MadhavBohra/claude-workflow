@@ -11,6 +11,90 @@
       "description": "Parallel worktree development, PR shipping, testing, docs, clean-code review, security audits (general + Cloudflare), token discipline, and safety hooks.",
       "category": "development",
       "source": "./plugins/flow"
+    },
+    {
+      "name": "differential-review",
+      "description": "Security-focused review of code changes, using git history.",
+      "category": "security",
+      "author": {
+        "name": "Trail of Bits"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/differential-review",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      }
+    },
+    {
+      "name": "static-analysis",
+      "description": "Static analysis with CodeQL and Semgrep, and SARIF parsing.",
+      "category": "security",
+      "author": {
+        "name": "Trail of Bits"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/static-analysis",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      }
+    },
+    {
+      "name": "insecure-defaults",
+      "description": "Detects insecure default configurations such as hardcoded credentials and fail-open fallbacks.",
+      "category": "security",
+      "author": {
+        "name": "Trail of Bits"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/insecure-defaults",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      }
+    },
+    {
+      "name": "sharp-edges",
+      "description": "Identifies error-prone APIs, dangerous configurations, and footgun designs.",
+      "category": "security",
+      "author": {
+        "name": "Trail of Bits"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/sharp-edges",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      }
+    },
+    {
+      "name": "supply-chain-risk-auditor",
+      "description": "Audits npm, PyPI, and Go dependencies for supply-chain risk.",
+      "category": "security",
+      "author": {
+        "name": "Trail of Bits"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/supply-chain-risk-auditor",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      }
+    },
+    {
+      "name": "variant-analysis",
+      "description": "Finds similar vulnerabilities across a codebase from one known bug.",
+      "category": "security",
+      "author": {
+        "name": "Trail of Bits"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/variant-analysis",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      }
     }
   ]
 }

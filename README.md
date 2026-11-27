@@ -2,23 +2,47 @@
 
 A personal Claude Code plugin that travels with you: install it on any machine and every session gets the same workflow for building in parallel worktrees, shipping tested and documented pull requests, keeping code clean, auditing for security problems, and spending fewer tokens.
 
-It is a plugin marketplace containing one plugin, `flow`.
+It is a plugin marketplace. `flow` is the plugin written here; the rest of the set is third-party plugins that the install script pulls in from their own repositories.
 
 ## Install
 
-In any Claude Code session:
+Everything, in one command:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/MadhavBohra/claude-workflow/main/install.sh | bash
+```
+
+Or from a clone: `./install.sh` for everything, `./install.sh flow superpowers@claude-plugins-official` for a subset.
+
+Only `flow`, from inside a Claude Code session:
 
 ```
 /plugin marketplace add MadhavBohra/claude-workflow
 /plugin install flow@claude-workflow
 ```
 
-Or from a shell:
+### What the install script adds
 
-```bash
-claude plugin marketplace add MadhavBohra/claude-workflow
-claude plugin install flow@claude-workflow
-```
+| Plugin | From | What it gives you |
+|--------|------|-------------------|
+| `flow` | this repo | Everything described below |
+| `feature-dev` | Anthropic | Structured feature work: explore, design, implement, review |
+| `security-guidance` | Anthropic | Security warnings on edits and a review of committed changes |
+| `hookify` | Anthropic | Turns "never do X again" into an enforced hook |
+| `claude-md-management` | Anthropic | Keeps `CLAUDE.md` accurate and short |
+| `commit-commands` | Anthropic | Commit, push, and open a PR in one step |
+| `superpowers` | Jesse Vincent | Brainstorming, written plans, test-driven development, systematic debugging |
+| `cloudflare` | Cloudflare | Guidance for Workers and the Cloudflare developer platform |
+| `differential-review` | Trail of Bits | Security review of a diff, using git history |
+| `static-analysis` | Trail of Bits | CodeQL, Semgrep, and SARIF parsing |
+| `insecure-defaults` | Trail of Bits | Finds hardcoded credentials and fail-open defaults |
+| `sharp-edges` | Trail of Bits | Finds error-prone APIs and footgun designs |
+| `supply-chain-risk-auditor` | Trail of Bits | Audits npm, PyPI, and Go dependencies |
+| `variant-analysis` | Trail of Bits | Finds more instances of a known bug |
+
+The first seven third-party plugins are installed from Anthropic's official marketplace (`claude-plugins-official`), which pins and updates them. The Trail of Bits plugins are listed in this marketplace, each pinned to a specific commit of [trailofbits/skills](https://github.com/trailofbits/skills) (CC-BY-SA-4.0); to take a newer version, change the `sha` in `.claude-plugin/marketplace.json`. None of their code is copied into this repository.
+
+Every plugin adds to the context each session loads, and several of these overlap (`flow:pr` and `commit-commands`; `flow:security-audit`, `security-guidance`, and the Trail of Bits set). Disable the ones a project does not need with `/plugin`.
 
 Update later with `claude plugin marketplace update claude-workflow`.
 
