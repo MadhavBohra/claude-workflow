@@ -1,5 +1,5 @@
 {
-  "description": "flow safety guard: blocks commits containing secrets, force-pushes to main/master, and recursive deletes of root or home.",
+  "description": "flow hooks: safety guard (blocks secret commits, force-push to main/master, recursive delete of root/home) and an ASD-STE100 response-style reminder at session start.",
   "hooks": {
     "PreToolUse": [
       {
@@ -9,6 +9,18 @@
             "type": "command",
             "command": "command -v python3 >/dev/null 2>&1 || exit 0; python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\"",
             "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/ste-style.sh\"",
+            "timeout": 10
           }
         ]
       }
