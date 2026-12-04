@@ -95,6 +95,60 @@
         "path": "plugins/variant-analysis",
         "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
       }
+    },
+    {
+      "name": "caveman",
+      "description": "Terse caveman-style replies to cut output tokens. Manual start only (see CAVEMAN_DEFAULT_MODE).",
+      "category": "style",
+      "author": {
+        "name": "Julius Brussee"
+      },
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman",
+        "sha": "41d4d9afb04a62a4ced3285326998b44895493b1"
+      }
+    },
+    {
+      "name": "i-have-adhd",
+      "description": "ADHD-friendly output: next action first, numbered steps, no tangents. Opt-in.",
+      "category": "style",
+      "author": {
+        "name": "Ayoub G."
+      },
+      "source": {
+        "source": "github",
+        "repo": "ayghri/i-have-adhd",
+        "sha": "08ef2113990e2578f5f3097763211f0d53dc0f87"
+      }
+    },
+    {
+      "name": "visual-explainer",
+      "description": "Turns diagrams, diff reviews, plans, and data tables into self-contained HTML pages.",
+      "category": "visualization",
+      "author": {
+        "name": "nicobailon"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nicobailon/visual-explainer.git",
+        "path": "plugins/visual-explainer",
+        "sha": "916b21212eac7ed002d00ef5dd12695099775521"
+      }
+    },
+    {
+      "name": "understand-anything",
+      "description": "Builds an interactive knowledge graph of a codebase, with tours and explanations.",
+      "category": "understanding",
+      "author": {
+        "name": "Egonex"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Egonex-AI/Understand-Anything.git",
+        "path": "understand-anything-plugin",
+        "sha": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0"
+      }
     }
   ]
 }

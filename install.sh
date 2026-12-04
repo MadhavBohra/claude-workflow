@@ -18,6 +18,7 @@ ALL=(
   "flow@$MARKETPLACE"
   "differential-review@$MARKETPLACE" "static-analysis@$MARKETPLACE" "insecure-defaults@$MARKETPLACE"
   "sharp-edges@$MARKETPLACE" "supply-chain-risk-auditor@$MARKETPLACE" "variant-analysis@$MARKETPLACE"
+  "caveman@$MARKETPLACE" "i-have-adhd@$MARKETPLACE" "visual-explainer@$MARKETPLACE" "understand-anything@$MARKETPLACE"
   "feature-dev@$OFFICIAL" "security-guidance@$OFFICIAL" "hookify@$OFFICIAL"
   "claude-md-management@$OFFICIAL" "commit-commands@$OFFICIAL"
   "superpowers@$OFFICIAL" "cloudflare@$OFFICIAL"
